@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# C/C++
+*.o
+*.out
+*.exe
+
+# Java
+*.class
+
+# secrets
+.env
